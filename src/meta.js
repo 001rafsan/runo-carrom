@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Carrom say and look like
 const BIG = { w: '9', b: '9', q: 'Q', s: 'S' }, SUB = { w: 'সাদা ঘুঁটি', b: 'কালো ঘুঁটি', q: 'রানি', s: 'স্ট্রাইকার' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'carrom', motif: 'dust', start: 'স্ট্রাইক করো', line: 'আড্ডার টেবিল, পাউডার ছড়ানো বোর্ড', vars: { hot: '#ffc12e', ink: '#2a1400', r: '10px', skew: '0deg', track: '-.02em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffd9a0', glow: [1, 0.62, 0.22], core: [1, 0.9, 0.65] },
   key: 'carrom', tag: 'CARROM', top: 'FLICK · POCKET', piece: 'ঘুঁটি',
   showcase: [['y', 'w'], ['k', 'b'], ['r', 'q'], ['o', 's'], ['y', 'w'], ['k', 'b'], ['r', 'q'], ['b', 's'], ['g', 'w'], ['x', 'back']],
   toss: [['y', 'w'], ['k', 'b'], ['r', 'q'], ['o', 's'], ['g', 'w'], ['p', 'b'], ['r', 'q'], ['b', 's']],
